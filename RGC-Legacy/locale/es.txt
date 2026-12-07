@@ -1,0 +1,74 @@
+#: locale=es
+
+## Acción
+
+### URL
+LinkBehaviour_4B3DC392_5169_B804_41B6_1E2ECA0E6D8E.source = https://api.whatsapp.com/send?phone=19567894823&text=Hello,%20I%E2%80%99m%20interested%20in%20starting%20a%20new%20project%20and%20would%20love%20to%20discuss%20the%20details.
+LinkBehaviour_3299740F_21DC_0B10_41C0_67DDAC0EC1D4.source = https://api.whatsapp.com/send?phone=19567894823&text=Hello,%20I%E2%80%99m%20interested%20in%20starting%20a%20new%20project%20and%20would%20love%20to%20discuss%20the%20details.
+LinkBehaviour_39A7079C_2154_1531_41BC_1F0F465F40DD.source = https://rainearchitects.com/
+LinkBehaviour_4B3A4399_5169_B804_41D0_15DAD81859BC.source = https://rainearchitects.com/
+LinkBehaviour_36C510BF_2154_0B70_41A0_D0D8A0C999D7.source = https://www.facebook.com/profile.php?id=61585234204838
+LinkBehaviour_4B3B939B_5169_B804_41B7_BA0DC4025639.source = https://www.facebook.com/profile.php?id=61585234204838
+PopupWebFrameBehaviour_4B3C5390_5169_B804_41D2_3816D5E6588B.url = https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3319.8193341673605!2d-98.80029937784465!3d26.371987987493103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sni!4v1793910646639!5m2!1sen!2sni
+PopupWebFrameBehaviour_414B0370_1C3E_580B_41AE_6A2C56709307.url = https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3319.8193341673605!2d-98.80029937784465!3d26.371987987493103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sni!4v1793910646639!5m2!1sen!2sni
+LinkBehaviour_37445796_2154_1531_41A5_F45AC7537A7B.source = https://www.instagram.com/rainearchitects/
+LinkBehaviour_4B3A6399_5169_B804_41C2_B2BD7A1F0580.source = https://www.instagram.com/rainearchitects/
+LinkBehaviour_369CB194_2154_0D31_41A3_E910064E897F.source = https://www.linkedin.com/company/raine-architects/
+LinkBehaviour_4B3A5399_5169_B804_41BE_05D59B348AB0.source = https://www.linkedin.com/company/raine-architects/
+LinkBehaviour_4B3A1399_5169_B804_41B1_D71DA71BBA84.source = mailto:edgar@rainearchitects.com?subject=New%20Project%20Inquiry&body=Hello%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20new%20project%20and%20would%20love%20to%20discuss%20the%20details.
+LinkBehaviour_346B5BEE_21D4_1D10_41B3_4190957F310B.source = mailto:edgar@rainearchitects.com?subject=New%20Project%20Inquiry&body=Hello%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20new%20project%20and%20would%20love%20to%20discuss%20the%20details.
+
+## Media
+
+### Floorplan
+
+### Imágen
+imlevel_4C937175_51AB_F80C_41B0_661989F87B15.url = media/map_B8DB214F_AD1C_368F_41E5_7477B3694D99_es_0.webp
+imlevel_4C935176_51AB_F80C_41AC_D9DF8124AA5D.url = media/map_B8DB214F_AD1C_368F_41E5_7477B3694D99_es_1.webp
+imlevel_4C93B176_51AB_F80C_41D1_1AA6D98172C9.url = media/map_B8DB214F_AD1C_368F_41E5_7477B3694D99_es_2.webp
+imlevel_4C93A176_51AB_F80C_41BA_1C3F13FC238E.url = media/map_B8DB214F_AD1C_368F_41E5_7477B3694D99_es_3.webp
+
+### Título
+panorama_5C6D9119_5083_3692_41D1_3F0AF818A45E.label = BARBER SHOP POST_1
+panorama_5C0E6AB5_5083_2B92_4193_D8EC3F53233A.label = BOUTIQUE_ POST_1
+panorama_5C0F718B_5083_1676_41C3_65CADE9B8D5D.label = CAFETERIA POST_2
+panorama_5CC69F5F_515A_E83C_41B4_0C9ACB20B27B.label = Central View
+photo_9051C8AD_C3B7_6576_41E3_A5ABF95C37F7.label = Front View
+photo_9051C8AD_C3B7_6576_41E3_A5ABF95C37F7.label = Front View
+photo_8D5CA48F_C3B9_ED32_41DD_2CD8F79992FD.label = Left View
+photo_8D5CA48F_C3B9_ED32_41DD_2CD8F79992FD.label = Left View
+panorama_5DC7F0C2_515A_9804_41CA_94005F8F9305.label = Left View
+panorama_5C0EC904_5083_1672_41CA_85C84C4E3F32.label = PILATES POST_1
+panorama_8DE92D49_AD0C_EEF3_41E0_950F7736C8C6.label = Portada
+photo_91C18D8F_C3B7_DF32_41E2_42E2A2EED8E2.label = Right View
+photo_91C18D8F_C3B7_DF32_41E2_42E2A2EED8E2.label = Right View
+panorama_5CFF3E84_515A_A80C_41CB_922DB3851F6A.label = Right View
+map_B8DB214F_AD1C_368F_41E5_7477B3694D99.label = floorplan
+album_B8937E15_AD1C_2A93_41C5_526986265E3C.label = Álbum de Fotos Front View
+
+## Skin
+
+### Imágen
+Image_0AF8F9FA_1E43_FE84_4199_71CCC59AA4A2.url = skin/Image_0AF8F9FA_1E43_FE84_4199_71CCC59AA4A2_es.png
+Image_0AF8F9FA_1E43_FE84_4199_71CCC59AA4A2_mobile.url = skin/Image_0AF8F9FA_1E43_FE84_4199_71CCC59AA4A2_mobile_es.png
+Image_0B5E369C_1E42_B2BC_41B2_0EAECC60A389.url = skin/Image_0B5E369C_1E42_B2BC_41B2_0EAECC60A389_es.png
+Image_0B5E369C_1E42_B2BC_41B2_0EAECC60A389_mobile.url = skin/Image_0B5E369C_1E42_B2BC_41B2_0EAECC60A389_mobile_es.png
+Image_0C0638E9_1E42_7E85_41B1_1858A22455E8.url = skin/Image_0C0638E9_1E42_7E85_41B1_1858A22455E8_es.png
+Image_0C0638E9_1E42_7E85_41B1_1858A22455E8_mobile.url = skin/Image_0C0638E9_1E42_7E85_41B1_1858A22455E8_mobile_es.png
+Image_0C16FF35_1E7E_B38C_416B_84D68684D03B.url = skin/Image_0C16FF35_1E7E_B38C_416B_84D68684D03B_es.png
+Image_0C16FF35_1E7E_B38C_416B_84D68684D03B_mobile.url = skin/Image_0C16FF35_1E7E_B38C_416B_84D68684D03B_mobile_es.png
+Image_0C4F401C_1E41_ED83_41BB_561B96ABE313.url = skin/Image_0C4F401C_1E41_ED83_41BB_561B96ABE313_es.png
+Image_0C4F401C_1E41_ED83_41BB_561B96ABE313_mobile.url = skin/Image_0C4F401C_1E41_ED83_41BB_561B96ABE313_mobile_es.png
+Image_0F444E81_1E41_B285_4192_AD3FECBDA9E2.url = skin/Image_0F444E81_1E41_B285_4192_AD3FECBDA9E2_es.png
+Image_0F444E81_1E41_B285_4192_AD3FECBDA9E2_mobile.url = skin/Image_0F444E81_1E41_B285_4192_AD3FECBDA9E2_mobile_es.png
+Image_102A849D_1E41_96BD_41A7_C7DE9642A918.url = skin/Image_102A849D_1E41_96BD_41A7_C7DE9642A918_es.jpg
+Image_102A849D_1E41_96BD_41A7_C7DE9642A918_mobile.url = skin/Image_102A849D_1E41_96BD_41A7_C7DE9642A918_mobile_es.jpg
+Image_2FE2EF14_20B4_F531_41BF_92CB2B5132C3.url = skin/Image_2FE2EF14_20B4_F531_41BF_92CB2B5132C3_es.png
+Image_2FE2EF14_20B4_F531_41BF_92CB2B5132C3_mobile.url = skin/Image_2FE2EF14_20B4_F531_41BF_92CB2B5132C3_mobile_es.png
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = RGC Legacy
